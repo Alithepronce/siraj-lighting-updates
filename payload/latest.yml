@@ -1,8 +1,8 @@
-version: 1.0.10
+version: 1.0.11
 files:
-  - url: SirajLighting-Setup-1.0.10.exe
-    sha512: EqNL1OuPMsH9Y2lIbrgc7eLO2n7+GkbcP3T8l+DkcJj2/BJ7LK5Oer9ELDfsEzhfzO4DzAEljbOBMRt1V6d64g==
-    size: 110858912
-path: SirajLighting-Setup-1.0.10.exe
-sha512: EqNL1OuPMsH9Y2lIbrgc7eLO2n7+GkbcP3T8l+DkcJj2/BJ7LK5Oer9ELDfsEzhfzO4DzAEljbOBMRt1V6d64g==
-releaseDate: '2026-12-11T17:02:52.681Z'
+  - url: SirajLighting-Setup-1.0.11.exe
+    sha512: mAiCDgVzal3BS5G2BfS2LQdQDpU+GlIvAGXR0CXIIs/WLC+Xy0hlTRFhr2ZxxuV8un0snAk6r+Bd+07kkXpheQ==
+    size: 110860716
+path: SirajLighting-Setup-1.0.11.exe
+sha512: mAiCDgVzal3BS5G2BfS2LQdQDpU+GlIvAGXR0CXIIs/WLC+Xy0hlTRFhr2ZxxuV8un0snAk6r+Bd+07kkXpheQ==
+releaseDate: '2026-12-11T21:07:11.923Z'
